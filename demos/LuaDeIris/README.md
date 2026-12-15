@@ -1,8 +1,24 @@
 # Lua de Íris
 
+[Quick start](../../README.md#quick-start) · [VFX controls](../../docs/TOUR.md#vfx-timeline) · [Português](#lua-de-íris-em-português)
+
+[![Lua de Íris running in Sculta Studio with five editable effects](../../docs/art/vfx.png)](../../docs/art/vfx.png)
+
+After building Studio in release mode, run [Abrir.cmd](Abrir.cmd). The six-second loop pairs [animated geometry](LuaDeIris.glb) with [five editable effects](LuaDeIris.scultafx). Under **Na cena**, hide one layer at a time to see what each contributes. The emitters use world coordinates, so reposition them too if you move the model.
+
+| Concept art | External render |
+| :---: | :---: |
+| [![Original image concept](Conceito.png)](Conceito.png) | [![Render by Cinema.py](Capa.png)](Capa.png) |
+
+The concept was generated with ChatGPT. [Lua.py](Lua.py) builds the GLB and effects with NumPy and SciPy. [Cinema.py](Cinema.py) renders the geometry with its own camera and lighting using ModernGL, without the additional Studio emitters. The ready-to-run files are included. The [regeneration commands](#regenerar-a-demo) overwrite the generated files and require Python, NumPy, SciPy, ModernGL, FFmpeg and OpenGL 3.3.
+
+---
+
+# Lua de Íris em português
+
 [Voltar ao Studio](../../README.md) · [Guia do editor](../../docs/GUIA.md)
 
-![Render do modelo com iluminação da demo](Capa.png)
+[Ver o render externo](Capa.png)
 
 Após compilar o Studio em release, execute [Abrir.cmd](Abrir.cmd). O ciclo de seis segundos combina três chamas, filamentos, reflexos móveis e pétalas.
 

@@ -1,3 +1,28 @@
+# Support
+
+[Interface tour](docs/TOUR.md) · [Connect an agent](mcp/README.md) · [Português](#suporte)
+
+## Troubleshooting
+
+| Symptom | First check |
+| --- | --- |
+| The demo launcher cannot find Studio | [Build the release executable](README.md#quick-start). For linker errors, check Visual Studio C++ Build Tools and the Windows SDK. |
+| The model is out of view | Open the GLB from **Arquivo** and press Home to reset the camera. |
+| Orbiting looks slow or changes the lighting | Try **Econômico** and check the GPU time. Check whether simplified lighting during camera movement is enabled. |
+| An object stays selected | Press Esc to cancel an active transform, then press Esc again or click empty space. |
+| Effects are missing | Check the loaded `.scultafx` file, visibility, Solo and playback in the VFX workspace. |
+| MP4 export fails | Run `ffmpeg -version` in the same environment used to launch Studio. |
+| The agent reaches the wrong window | List instances and pass the selected `instance_id` with every call. |
+| The agent cannot open Studio | Check `SCULTA_STUDIO_BIN` and the absolute MCP script path. Restart Studio after installing the runtime. |
+
+## Ask the community
+
+[Search issues](https://github.com/wilkker69/ScultaStudio/issues) · [Get help](https://github.com/wilkker69/ScultaStudio/issues/new?template=help.yml) · [Report a bug](https://github.com/wilkker69/ScultaStudio/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/wilkker69/ScultaStudio/issues/new?template=feature.yml)
+
+Include the commit from `git rev-parse --short HEAD`, Windows version, GPU, graphics profile and steps to reproduce. Try the bundled demo if possible. Remove personal information, private paths and credentials. Support is community-based. Follow the [security policy](SECURITY.md) for private reports.
+
+---
+
 # Suporte
 
 [Guia do editor](docs/GUIA.md) · [Configurar MCP](mcp/README.md) · [Abrir uma solicitação](https://github.com/wilkker69/ScultaStudio/issues/new/choose)

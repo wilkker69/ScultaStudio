@@ -1,16 +1,16 @@
-name: Sugerir recurso
-description: Propor melhorias no editor ou no servidor MCP
-title: "[Ideia] "
+name: "Suggest a feature · Sugerir recurso"
+description: "Ideas for the editor or MCP server. Pode escrever em português."
+title: "[Idea] "
 body:
   - type: textarea
     id: need
     attributes:
-      label: Que tarefa você gostaria de realizar?
+      label: "What would you like to do? · Qual é seu objetivo?"
     validations:
       required: true
   - type: textarea
     id: experience
     attributes:
-      label: Como você imagina o fluxo no Studio?
+      label: "How would this work in Studio? · Como isso funcionaria no Studio?"
     validations:
       required: true

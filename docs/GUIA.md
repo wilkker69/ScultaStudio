@@ -1,10 +1,10 @@
 # Guia do editor
 
-[Início](../README.md) · [Suporte](../SUPPORT.md) · [Servidor MCP](../mcp/README.md)
+[Início](../README.pt-BR.md) · [Suporte](../SUPPORT.md#suporte) · [Servidor MCP](../mcp/README.md#usar-o-studio-com-um-agente)
 
 ## Abrir uma cena
 
-Depois de [compilar o editor](../README.md#primeiros-passos), abra a demo com o atalho ou use o comando abaixo, na raiz do repositório.
+Depois de [compilar o editor](../README.pt-BR.md#primeiros-passos), abra a demo com o atalho ou use o comando abaixo, na raiz do repositório.
 
 ```powershell
 .\target\release\sculta-studio.exe --open "$PWD\demos\LuaDeIris\LuaDeIris.glb" --vfx "$PWD\demos\LuaDeIris\LuaDeIris.scultafx" --workspace VFX --play --no-grid

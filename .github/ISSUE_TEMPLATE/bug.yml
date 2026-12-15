@@ -1,27 +1,27 @@
-name: Relatar um bug
-description: Falha, problema visual ou queda de desempenho no Studio
+name: "Report a bug · Relatar um bug"
+description: "Crashes, visual glitches or performance issues. Pode escrever em português."
 title: "[Bug] "
 body:
   - type: markdown
     attributes:
-      value: "Remova dados pessoais, tokens e caminhos privados. Para segurança, consulte SECURITY.md."
+      value: "Remove personal data, tokens and private paths. See SECURITY.md for private reports."
   - type: textarea
     id: steps
     attributes:
-      label: Como reproduzir?
-      description: Descreva o arquivo de exemplo, a aba, o comando ou atalho e a sequência de ações.
+      label: "Steps to reproduce · Como reproduzir?"
+      description: "Include the sample file, workspace, command or shortcut and the steps you took."
     validations:
       required: true
   - type: textarea
     id: observation
     attributes:
-      label: O que aconteceu e o que você esperava?
+      label: "Actual and expected behavior · O que aconteceu e o que você esperava?"
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
-      label: Ambiente
-      description: Versão do Windows, GPU, perfil gráfico e commit. Inclua o backend e a resolução se o problema for visual.
+      label: "Environment · Ambiente"
+      description: "Windows version, GPU, graphics profile and commit. For visual issues, include the backend and resolution."
     validations:
       required: true

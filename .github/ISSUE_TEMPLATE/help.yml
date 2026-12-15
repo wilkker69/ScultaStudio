@@ -1,11 +1,11 @@
-name: Pedir ajuda
-description: Dúvida de instalação, uso ou integração
-title: "[Ajuda] "
+name: "Get help · Pedir ajuda"
+description: "Installation, editor controls or integration. Pode escrever em português."
+title: "[Help] "
 body:
   - type: textarea
     id: question
     attributes:
-      label: O que você quer fazer e onde parou?
-      description: Inclua o que já tentou. Remova tokens e caminhos privados.
+      label: "What are you trying to do? · Onde você travou?"
+      description: "Describe what you tried. Remove tokens and private paths."
     validations:
       required: true

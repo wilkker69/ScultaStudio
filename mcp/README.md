@@ -1,3 +1,69 @@
+# Connect an agent to Studio
+
+[Studio](../README.md) · [Recommended skills](../docs/SKILLS.md) · [Português](#usar-o-studio-com-um-agente) · [Server license](LICENSE) · [Credits](NOTICE.md)
+
+The optional MCP server runs as a separate Node.js process. It receives JSON-RPC messages over standard input and output and talks to Studio over a local HTTP connection.
+
+## Install the server
+
+[Build Studio](../README.md#quick-start) first. With Node.js 20 or newer, run these commands from the repository root in PowerShell.
+
+```powershell
+npm --prefix mcp ci --ignore-scripts
+npm --prefix mcp test
+(Resolve-Path .\mcp\bin\forma-mcp.mjs).Path
+```
+
+The lockfile pins `forma-3d@0.4.6` for the WebAssembly runtime. npm may display a notice about the rename to `sculta-3d`. Restart Studio after installing the runtime.
+
+## Configure your client
+
+Replace the example path with the absolute path printed above. Use the format your MCP client accepts.
+
+```json
+{
+  "mcpServers": {
+    "sculta": {
+      "command": "node",
+      "args": ["C:/Projects/ScultaStudio/mcp/bin/forma-mcp.mjs"]
+    }
+  }
+}
+```
+
+```toml
+[mcp_servers.sculta]
+command = "node"
+args = ["C:/Projects/ScultaStudio/mcp/bin/forma-mcp.mjs"]
+```
+
+## Check the connection
+
+Launch [Lua de Íris](../demos/LuaDeIris/README.md) and ask your agent to list Studio windows, select the one showing Lua de Íris and capture a preview. If your client allows direct calls, send these arguments to the `studio` tool in order. Replace `WINDOW_ID` with the returned instance ID.
+
+```json
+{"action":"instances"}
+```
+
+```json
+{"action":"capture","instance_id":"WINDOW_ID","params":{"width":960,"height":540}}
+```
+
+Use an explicit `instance_id` for each window action. Use `capture_ui` for an image that includes the controls. Use `tools/list` to check the available parameters.
+
+| Tool | What it controls |
+| --- | --- |
+| `studio` | Windows, scene edits, cameras, references, captures and desktop transactions through its `tx` action |
+| `vfx` | Effect layers, emitters, properties and playback |
+| `eval`, `inspect`, `tx` | Commands, state and transactions in the separate Forma session |
+| `animate`, `export` | GLB animation clips and Forma assets |
+
+Set `SCULTA_STUDIO_BIN` to override the release executable path. Set `SCULTA_WORKSPACE` for the asset library or `FORMA_WASM_PATH` for a custom runtime before launching Studio.
+
+Keep the instance registry in `%LOCALAPPDATA%\ScultaStudio\instances` private. It contains session information. Only connect trusted clients with access to your files. See [Security](../SECURITY.md).
+
+---
+
 # Usar o Studio com um agente
 
 [Início](../README.md) · [Licença do servidor](LICENSE) · [Origem do código](NOTICE.md)

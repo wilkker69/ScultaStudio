@@ -1,39 +1,35 @@
-<p align="center">
-  <img src="docs/art/sculta.svg" width="100%" alt="Sculta Studio — modelagem, animação e efeitos visuais em Rust">
-</p>
+<h1 align="center">Sculta Studio</h1>
+
+<p align="center">A native 3D editor for Windows. Inspect a mesh, export UV guides, animate a scene and preview particle effects in real time.</p>
 
 <p align="center">
-  <a href="https://github.com/wilkker69/ScultaStudio/actions/workflows/checks.yml"><img alt="Verificações" src="https://github.com/wilkker69/ScultaStudio/actions/workflows/checks.yml/badge.svg"></a>
-  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-28344a?style=flat">
-  <img alt="Rust e wgpu" src="https://img.shields.io/badge/Rust-wgpu-f28b35?style=flat">
-  <a href="LICENSE"><img alt="Código disponível, sem venda" src="https://img.shields.io/badge/Código_disponível-sem_venda-894b30?style=flat"></a>
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="docs/TOUR.md">Interface tour</a> ·
+  <a href="#results">Results</a> ·
+  <a href="docs/SKILLS.md">Recommended skills</a> ·
+  <a href="SUPPORT.md">Support</a> ·
+  <a href="README.pt-BR.md">Português</a>
 </p>
 
-<p align="center">
-  <a href="#primeiros-passos">Instalação</a> ·
-  <a href="docs/GUIA.md">Guia do editor</a> ·
-  <a href="mcp/README.md">Agentes e MCP</a> ·
-  <a href="SUPPORT.md">Suporte</a> ·
-  <a href="CONTRIBUTING.md">Contribuir</a>
-</p>
+[![Sculta Studio Materials workspace with the cottage, object list and PBR maps](docs/art/studio.png)](docs/art/studio.png)
 
-**Sculta Studio** é um editor 3D para Windows. Abra um modelo, confira a malha e os materiais, ajuste uma animação e veja as partículas acompanharem a cena em tempo real. O editor roda no desktop com Rust e wgpu. A integração com agentes é opcional.
+**Materials** · Select a mesh in the Outliner, orbit the model and inspect its albedo, normal and packed ORM maps. The screenshots show the current Portuguese interface.
 
-## Lua de Íris
+| Animation | VFX graph |
+| :--- | :--- |
+| [![Exploded winch assembly with animation channels](docs/art/exploded.png)](docs/art/exploded.png) | [![Lua de Íris with the emitter graph open](docs/art/nodes.png)](docs/art/nodes.png) |
+| Scrub a clip and inspect a selected part as the assembly separates. | Follow a particle from spawn to render while the effect runs in the viewport. |
 
-A demo acompanha o projeto. Compare a ilustração que orientou o desenho com o modelo 3D renderizado. No Studio, você pode girar a câmera, percorrer o ciclo de seis segundos e desligar os efeitos, um por vez.
+[Explore all five views at full size →](docs/TOUR.md)
 
-| Conceito | Render do modelo |
-| :---: | :---: |
-| [![Arte de referência da Lua de Íris](demos/LuaDeIris/Conceito.png)](demos/LuaDeIris/Conceito.png) | [![Render da Lua de Íris com filamentos e pétalas](demos/LuaDeIris/Capa.png)](demos/LuaDeIris/Capa.png) |
+## Quick start
 
-O render foi produzido por `Cinema.py`. A cena interativa usa o [modelo GLB](demos/LuaDeIris/LuaDeIris.glb) e as [camadas de VFX](demos/LuaDeIris/LuaDeIris.scultafx). [Conheça a demo](demos/LuaDeIris/README.md).
+[![Windows and MCP tests](https://github.com/wilkker69/ScultaStudio/actions/workflows/checks.yml/badge.svg)](https://github.com/wilkker69/ScultaStudio/actions/workflows/checks.yml)
+![Windows x64](https://img.shields.io/badge/Windows-x64-344560)
+![Rust and wgpu](https://img.shields.io/badge/Rust-wgpu-e98033)
+[![Source available](https://img.shields.io/badge/license-source%20available-795441)](LICENSE)
 
-## Primeiros passos
-
-Use Windows x64, Git, Rust estável com Cargo, as ferramentas de compilação C++ do Visual Studio com o Windows SDK e um driver com suporte a DirectX 12 ou Vulkan. O desenvolvimento foi testado com a Intel UHD 730. Esta versão é distribuída em código-fonte.
-
-No PowerShell, execute
+Build from source with Git, stable Rust, the Visual Studio C++ Build Tools and the Windows SDK. Use a graphics driver that supports DirectX 12 or Vulkan. Run these commands in PowerShell.
 
 ```powershell
 git clone https://github.com/wilkker69/ScultaStudio.git
@@ -42,33 +38,44 @@ cargo build --locked --release
 .\demos\LuaDeIris\Abrir.cmd
 ```
 
-Para abrir a tela inicial sem carregar uma cena, execute `.\target\release\sculta-studio.exe --no-auto-load`. Para explorar seus próprios arquivos, siga o [guia do editor](docs/GUIA.md).
+**Try this first** · In the VFX library, look under **Na cena** and click the eye beside **Fogo lunar I**. Watch the sparks disappear while the animated mesh keeps moving. Toggle the eye again to bring them back.
 
-## O que dá para fazer
+To open your own GLB, glTF or OBJ, run `.\target\release\sculta-studio.exe --no-auto-load` and choose **Arquivo**. Press `Ctrl+K` to find commands, `F` to frame a selection and `Esc` to clear it.
 
-| Área | Experimente |
-| --- | --- |
-| Modelagem | Importe GLB, glTF ou OBJ. Inspecione a topologia, posicione objetos e alterne entre sólido e wireframe. |
-| Materiais | Confira albedo, normais e propriedades PBR. Compare a esfera de prévia com o objeto iluminado. |
-| UV | Use projeção por caixa, empacotamento, visualização de sobreposições e exportação de guias. |
-| Animação | Percorra clipes, ajuste chaves e confira curvas e deformações na linha do tempo. |
-| VFX | Combine 25 presets, emissores, trilhas, gradientes e bloom. Salve as camadas em `.scultafx`. |
-| Renderização | Ajuste qualidade e pós-processamento. Exporte imagens, sequências ou MP4 com FFmpeg. |
-| IA | Conecte um cliente MCP por entrada e saída padrão. Controle uma janela específica do Studio. |
+## Results
 
-**Atalhos úteis** · `Ctrl+K` abre os comandos · `Esc` limpa a seleção ou cancela a transformação atual · `F` enquadra a seleção · `Espaço` alterna a reprodução do clipe.
+Two versions of the same cottage, rendered from the same angle. Compare the shape of the roof tiles, the grain of the timber and the exposed rock. Both the geometry and the materials change between versions.
 
-## Documentação
+| Low poly · 9,538 triangles | Textured PBR · 33,932 triangles |
+| :---: | :---: |
+| [![Cottage with flat colors and faceted trees](docs/art/cottage-low.png)](docs/art/cottage-low.png) | [![Cottage with textured roof tiles, plaster and timber](docs/art/cottage-pbr.png)](docs/art/cottage-pbr.png) |
 
-- [Guia do editor](docs/GUIA.md) · instalação, controles, arquivos e exportação
-- [Servidor MCP](mcp/README.md) · configuração, exemplos e controle de instâncias
-- [Arquitetura e testes](docs/ARQUITETURA.md) · crates, fluxo de dados, testes e relatórios históricos
-- [Suporte](SUPPORT.md) · problemas de abertura, renderização, VFX e conexão
-- [Contribuições](CONTRIBUTING.md) · como propor uma alteração
-- [Segurança](SECURITY.md) · como relatar um problema em privado
+These are project renders made with an external rendering script. The [Lua de Íris demo](demos/LuaDeIris/README.md) includes the model, VFX and generation scripts. The cottage, winch and Saturn Cow are gallery examples only.
 
-## Licenças
+## Recommended skills
 
-O código original do editor está disponível para estudo, uso e modificação. A [licença do Studio](LICENSE) proíbe a venda do programa e exige código correspondente público e gratuito ao redistribuir uma versão. Você pode vender as suas próprias criações feitas com o editor.
+Skills are optional instructions for a compatible AI agent. The editor runs independently. The [skills guide](docs/SKILLS.md) pairs each recommendation with a sample prompt, the tools it needs and a result you can inspect.
 
-O servidor MCP em [`mcp/`](mcp/NOTICE.md) segue a [GPL-3.0-or-later](mcp/LICENSE). As dependências conservam suas licenças. O Sculta Studio é um projeto independente e utiliza opcionalmente o motor [Forma, hoje Sculta](https://github.com/wrong-nebula/sculta).
+| Task | Skill | Example |
+| --- | --- | --- |
+| Match a model to a reference | [`reference-modeling`](docs/SKILLS.md#reference-modeling) | Check the silhouette and proportions of Saturn Cow. |
+| Paint an existing UV layout | [`uv-guided-texturing`](docs/SKILLS.md#uv-guided-texturing) | Compare the cottage's albedo, normal and ORM maps. |
+| Plan the timing of an effect | [`stylized-niagara-vfx`](docs/SKILLS.md#stylized-niagara-vfx) | Study the layers in Lua de Íris. Niagara authoring requires Unreal Engine. |
+
+[![Saturn Cow, from the UV guide through painted textures to the final model](docs/art/saturn-atlas.png)](docs/SKILLS.md#reference-modeling)
+
+*Saturn Cow · UV guide, painted atlas and finished render. The model combines a reference study with UV-guided painting.*
+
+## Guides and support
+
+- [Interface tour](docs/TOUR.md) · controls, workspace names and shortcuts
+- [Connect an agent](mcp/README.md) · local MCP setup and window selection
+- [Get help](SUPPORT.md) · troubleshooting, bug reports and feature requests
+- [Architecture and tests](docs/ARQUITETURA.md) · Rust crates and benchmark reports in Portuguese
+- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Report privately](https://github.com/wilkker69/ScultaStudio/security/advisories/new)
+
+## Licensing
+
+You can study, use and modify the editor under the [Studio license](LICENSE). It prohibits selling the editor and requires free public access to the corresponding source when you redistribute it. You can sell your own creations made with the editor.
+
+The [separate MCP server](mcp/NOTICE.md) is licensed under [GPL-3.0-or-later](mcp/LICENSE). Dependencies retain their own licenses. Sculta Studio is an independent project with optional support for the [Forma engine, now Sculta](https://github.com/wrong-nebula/sculta).
