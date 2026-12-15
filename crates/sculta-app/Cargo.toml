@@ -1,0 +1,29 @@
+[package]
+name = "sculta-app"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+publish = false
+
+[[bin]]
+name = "sculta-studio"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+crossbeam-channel.workspace = true
+eframe.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+egui_dock.workspace = true
+glam.workspace = true
+image.workspace = true
+raw-window-handle = "0.6"
+rfd.workspace = true
+sculta-bridge = { path = "../sculta-bridge" }
+sculta-core = { path = "../sculta-core" }
+sculta-render = { path = "../sculta-render" }
+sculta-vfx = { path = "../sculta-vfx" }
+serde.workspace = true
+serde_json.workspace = true
+wgpu.workspace = true

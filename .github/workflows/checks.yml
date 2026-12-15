@@ -1,0 +1,30 @@
+name: Verificações
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  studio:
+    name: Studio · Windows
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup default stable
+      - run: cargo check --locked --workspace --all-targets
+      - run: cargo test --locked --workspace --lib --bins
+      - run: cargo test --locked --workspace --doc
+  mcp:
+    name: MCP · Node
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: mcp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm test

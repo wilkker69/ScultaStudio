@@ -1,0 +1,17 @@
+[package]
+name = "sculta-render"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+image.workspace = true
+rayon.workspace = true
+sculta-core = { path = "../sculta-core" }
+sculta-vfx = { path = "../sculta-vfx" }
+serde.workspace = true
+wgpu.workspace = true

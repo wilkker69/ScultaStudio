@@ -1,0 +1,3072 @@
+{
+  "format_version": 1,
+  "studio_version": "3.0.0",
+  "name": "Demo 03 - Chale Atmosferico",
+  "target_model_hint": "lowpoly_cottage_v2/cottage_v2_animated.glb",
+  "quality": "Equilibrado",
+  "post": {
+    "bloom_enabled": true,
+    "bloom_intensity": 0.42,
+    "bloom_threshold": 0.92,
+    "bloom_soft_knee": 0.35,
+    "bloom_half_res": true,
+    "exposure": 1.0,
+    "contrast": 1.04,
+    "saturation": 1.08,
+    "temperature": 0.0,
+    "vignette_intensity": 0.14,
+    "chromatic_aberration": 0.0012,
+    "motion_blur_strength": 0.0,
+    "distortion_enabled": true,
+    "tonemap_enabled": true
+  },
+  "effects": [
+    {
+      "id": 1,
+      "name": "Fumaca da Chamine",
+      "preset_id": "animated_smoke",
+      "enabled": true,
+      "solo": false,
+      "muted": false,
+      "loop_playback": true,
+      "seed": 707,
+      "intensity": 1.0,
+      "global_scale": 1.0,
+      "attach_target": "Global",
+      "emitters": [
+        {
+          "name": "Nuvens de Fumaça",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Circle": {
+              "radius": 0.24
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            1.35,
+            3.65,
+            -0.45
+          ],
+          "spawn_rate": 24.0,
+          "bursts": [],
+          "max_particles": 280,
+          "lifetime": [
+            1.6,
+            3.0
+          ],
+          "velocity_dir": [
+            0.22,
+            1.0,
+            0.1
+          ],
+          "speed": [
+            0.65,
+            1.15
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "drag": 0.45,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 0.75,
+          "curl_noise_scale": 1.1,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 0.8,
+          "vortex_pull": 0.15,
+          "collision_enabled": false,
+          "collision_y": 0.0,
+          "collision_bounce": 0.45,
+          "size_range": [
+            0.32,
+            0.68
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -60.0,
+            60.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.4,
+                "in_tangent": 1.5,
+                "out_tangent": 1.5
+              },
+              {
+                "t": 0.4,
+                "value": 1.0,
+                "in_tangent": 1.45,
+                "out_tangent": 1.45
+              },
+              {
+                "t": 1.0,
+                "value": 1.85,
+                "in_tangent": 1.4166666,
+                "out_tangent": 1.4166666
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  0.78,
+                  0.8,
+                  0.84,
+                  0.0
+                ]
+              },
+              {
+                "t": 0.18,
+                "color": [
+                  0.75,
+                  0.78,
+                  0.82,
+                  0.62
+                ]
+              },
+              {
+                "t": 0.75,
+                "color": [
+                  0.55,
+                  0.58,
+                  0.63,
+                  0.36
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  0.4,
+                  0.42,
+                  0.46,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Alpha",
+            "render_mode": "Billboard",
+            "texture": "SmokePuff",
+            "emissive_hdr": 0.95,
+            "soft_particle_fade": 0.5,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.18,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 3
+          }
+        }
+      ],
+      "trails": [],
+      "timeline": {
+        "duration": 4.0,
+        "looping": true,
+        "sync_with_scene_anim": true,
+        "start_delay": 0.0,
+        "events": [],
+        "intensity_keys": [
+          {
+            "time": 0.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          },
+          {
+            "time": 4.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          }
+        ]
+      },
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "kind": "SpawnRate",
+            "pos": [
+              40.0,
+              120.0
+            ],
+            "float_param": 80.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 2,
+            "kind": "SetPosition",
+            "pos": [
+              240.0,
+              100.0
+            ],
+            "float_param": 0.65,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 3,
+            "kind": "SetVelocity",
+            "pos": [
+              430.0,
+              100.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 4,
+            "kind": "SetLifetime",
+            "pos": [
+              620.0,
+              100.0
+            ],
+            "float_param": 1.8,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 5,
+            "kind": "CurlNoise",
+            "pos": [
+              430.0,
+              240.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 6,
+            "kind": "Vortex",
+            "pos": [
+              810.0,
+              100.0
+            ],
+            "float_param": 0.8,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 7,
+            "kind": "Gravity",
+            "pos": [
+              1000.0,
+              100.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 8,
+            "kind": "Gradient",
+            "pos": [
+              810.0,
+              240.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              0.25,
+              0.72,
+              1.0,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 9,
+            "kind": "FloatCurve",
+            "pos": [
+              1000.0,
+              240.0
+            ],
+            "float_param": 0.28,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 10,
+            "kind": "ParticleOutput",
+            "pos": [
+              1210.0,
+              130.0
+            ],
+            "float_param": 2.2,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          }
+        ],
+        "links": [
+          {
+            "id": 11,
+            "from_node": 1,
+            "from_port": 0,
+            "to_node": 2,
+            "to_port": 0
+          },
+          {
+            "id": 12,
+            "from_node": 2,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 0
+          },
+          {
+            "id": 13,
+            "from_node": 3,
+            "from_port": 0,
+            "to_node": 4,
+            "to_port": 0
+          },
+          {
+            "id": 14,
+            "from_node": 4,
+            "from_port": 0,
+            "to_node": 6,
+            "to_port": 0
+          },
+          {
+            "id": 15,
+            "from_node": 6,
+            "from_port": 0,
+            "to_node": 7,
+            "to_port": 0
+          },
+          {
+            "id": 16,
+            "from_node": 7,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 0
+          },
+          {
+            "id": 17,
+            "from_node": 5,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 1
+          },
+          {
+            "id": 18,
+            "from_node": 8,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 1
+          },
+          {
+            "id": 19,
+            "from_node": 9,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 2
+          }
+        ],
+        "groups": [
+          {
+            "id": 900,
+            "title": "Spawn",
+            "min": [
+              20.0,
+              65.0
+            ],
+            "size": [
+              190.0,
+              140.0
+            ],
+            "color": [
+              240,
+              142,
+              36,
+              26
+            ]
+          },
+          {
+            "id": 901,
+            "title": "Initialize",
+            "min": [
+              220.0,
+              65.0
+            ],
+            "size": [
+              570.0,
+              250.0
+            ],
+            "color": [
+              56,
+              189,
+              248,
+              22
+            ]
+          },
+          {
+            "id": 902,
+            "title": "Update",
+            "min": [
+              795.0,
+              65.0
+            ],
+            "size": [
+              390.0,
+              250.0
+            ],
+            "color": [
+              34,
+              197,
+              94,
+              22
+            ]
+          },
+          {
+            "id": 903,
+            "title": "Render",
+            "min": [
+              1195.0,
+              65.0
+            ],
+            "size": [
+              210.0,
+              200.0
+            ],
+            "color": [
+              168,
+              85,
+              247,
+              26
+            ]
+          }
+        ],
+        "next_id": 20
+      },
+      "material_override": null,
+      "afterimage_enabled": false,
+      "afterimage_color": [
+        0.7,
+        0.7,
+        0.7,
+        0.4
+      ],
+      "dissolve_target_mesh": 0.0,
+      "use_gpu_compute": true
+    },
+    {
+      "id": 2,
+      "name": "Folhas ao Vento",
+      "preset_id": "wind_leaves",
+      "enabled": true,
+      "solo": false,
+      "muted": false,
+      "loop_playback": true,
+      "seed": 808,
+      "intensity": 1.0,
+      "global_scale": 2.2,
+      "attach_target": "Global",
+      "emitters": [
+        {
+          "name": "Folhas & Pétalas",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Box": {
+              "extents": [
+                2.6,
+                1.2,
+                2.6
+              ]
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            0.0,
+            1.6,
+            0.0
+          ],
+          "spawn_rate": 34.0,
+          "bursts": [],
+          "max_particles": 240,
+          "lifetime": [
+            2.4,
+            4.2
+          ],
+          "velocity_dir": [
+            1.0,
+            -0.22,
+            0.35
+          ],
+          "speed": [
+            1.1,
+            2.2
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "drag": 0.35,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 1.25,
+          "curl_noise_scale": 1.1,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 0.35,
+          "vortex_pull": 0.15,
+          "collision_enabled": false,
+          "collision_y": 0.0,
+          "collision_bounce": 0.45,
+          "size_range": [
+            0.14,
+            0.24
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -160.0,
+            160.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.2,
+                "in_tangent": 3.2,
+                "out_tangent": 3.2
+              },
+              {
+                "t": 0.25,
+                "value": 1.0,
+                "in_tangent": -0.2,
+                "out_tangent": -0.2
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -1.3333334,
+                "out_tangent": -1.3333334
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  0.95,
+                  0.62,
+                  0.24,
+                  0.0
+                ]
+              },
+              {
+                "t": 0.15,
+                "color": [
+                  0.95,
+                  0.62,
+                  0.24,
+                  1.0
+                ]
+              },
+              {
+                "t": 0.8,
+                "color": [
+                  0.78,
+                  0.35,
+                  0.16,
+                  1.0
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  0.55,
+                  0.24,
+                  0.12,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Alpha",
+            "render_mode": "Billboard",
+            "texture": "Leaf",
+            "emissive_hdr": 1.05,
+            "soft_particle_fade": 0.35,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.18,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 0
+          }
+        }
+      ],
+      "trails": [],
+      "timeline": {
+        "duration": 4.0,
+        "looping": true,
+        "sync_with_scene_anim": true,
+        "start_delay": 0.0,
+        "events": [],
+        "intensity_keys": [
+          {
+            "time": 0.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          },
+          {
+            "time": 4.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          }
+        ]
+      },
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "kind": "SpawnRate",
+            "pos": [
+              40.0,
+              120.0
+            ],
+            "float_param": 80.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 2,
+            "kind": "SetPosition",
+            "pos": [
+              240.0,
+              100.0
+            ],
+            "float_param": 0.65,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 3,
+            "kind": "SetVelocity",
+            "pos": [
+              430.0,
+              100.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 4,
+            "kind": "SetLifetime",
+            "pos": [
+              620.0,
+              100.0
+            ],
+            "float_param": 1.8,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 5,
+            "kind": "CurlNoise",
+            "pos": [
+              430.0,
+              240.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 6,
+            "kind": "Vortex",
+            "pos": [
+              810.0,
+              100.0
+            ],
+            "float_param": 0.8,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 7,
+            "kind": "Gravity",
+            "pos": [
+              1000.0,
+              100.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 8,
+            "kind": "Gradient",
+            "pos": [
+              810.0,
+              240.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              0.25,
+              0.72,
+              1.0,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 9,
+            "kind": "FloatCurve",
+            "pos": [
+              1000.0,
+              240.0
+            ],
+            "float_param": 0.28,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 10,
+            "kind": "ParticleOutput",
+            "pos": [
+              1210.0,
+              130.0
+            ],
+            "float_param": 2.2,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          }
+        ],
+        "links": [
+          {
+            "id": 11,
+            "from_node": 1,
+            "from_port": 0,
+            "to_node": 2,
+            "to_port": 0
+          },
+          {
+            "id": 12,
+            "from_node": 2,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 0
+          },
+          {
+            "id": 13,
+            "from_node": 3,
+            "from_port": 0,
+            "to_node": 4,
+            "to_port": 0
+          },
+          {
+            "id": 14,
+            "from_node": 4,
+            "from_port": 0,
+            "to_node": 6,
+            "to_port": 0
+          },
+          {
+            "id": 15,
+            "from_node": 6,
+            "from_port": 0,
+            "to_node": 7,
+            "to_port": 0
+          },
+          {
+            "id": 16,
+            "from_node": 7,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 0
+          },
+          {
+            "id": 17,
+            "from_node": 5,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 1
+          },
+          {
+            "id": 18,
+            "from_node": 8,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 1
+          },
+          {
+            "id": 19,
+            "from_node": 9,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 2
+          }
+        ],
+        "groups": [
+          {
+            "id": 900,
+            "title": "Spawn",
+            "min": [
+              20.0,
+              65.0
+            ],
+            "size": [
+              190.0,
+              140.0
+            ],
+            "color": [
+              240,
+              142,
+              36,
+              26
+            ]
+          },
+          {
+            "id": 901,
+            "title": "Initialize",
+            "min": [
+              220.0,
+              65.0
+            ],
+            "size": [
+              570.0,
+              250.0
+            ],
+            "color": [
+              56,
+              189,
+              248,
+              22
+            ]
+          },
+          {
+            "id": 902,
+            "title": "Update",
+            "min": [
+              795.0,
+              65.0
+            ],
+            "size": [
+              390.0,
+              250.0
+            ],
+            "color": [
+              34,
+              197,
+              94,
+              22
+            ]
+          },
+          {
+            "id": 903,
+            "title": "Render",
+            "min": [
+              1195.0,
+              65.0
+            ],
+            "size": [
+              210.0,
+              200.0
+            ],
+            "color": [
+              168,
+              85,
+              247,
+              26
+            ]
+          }
+        ],
+        "next_id": 20
+      },
+      "material_override": null,
+      "afterimage_enabled": false,
+      "afterimage_color": [
+        0.9,
+        0.5,
+        0.2,
+        0.4
+      ],
+      "dissolve_target_mesh": 0.0,
+      "use_gpu_compute": true
+    },
+    {
+      "id": 3,
+      "name": "Poeira Iluminada & Vagalumes",
+      "preset_id": "healing",
+      "enabled": true,
+      "solo": false,
+      "muted": false,
+      "loop_playback": true,
+      "seed": 909,
+      "intensity": 1.45,
+      "global_scale": 2.2,
+      "attach_target": "Global",
+      "emitters": [
+        {
+          "name": "Poeira Dourada Sol",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Box": {
+              "extents": [
+                2.2,
+                1.1,
+                2.2
+              ]
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "spawn_rate": 52.0,
+          "bursts": [],
+          "max_particles": 320,
+          "lifetime": [
+            1.0,
+            2.0
+          ],
+          "velocity_dir": [
+            0.1,
+            0.15,
+            0.05
+          ],
+          "speed": [
+            0.08,
+            0.25
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "drag": 0.35,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 0.6,
+          "curl_noise_scale": 1.4,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 1.5,
+          "vortex_pull": 0.15,
+          "collision_enabled": false,
+          "collision_y": 0.0,
+          "collision_bounce": 0.45,
+          "size_range": [
+            0.09,
+            0.18
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -60.0,
+            60.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.2,
+                "in_tangent": 3.2,
+                "out_tangent": 3.2
+              },
+              {
+                "t": 0.25,
+                "value": 1.0,
+                "in_tangent": -0.2,
+                "out_tangent": -0.2
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -1.3333334,
+                "out_tangent": -1.3333334
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  1.0,
+                  0.9,
+                  0.55,
+                  0.78
+                ]
+              },
+              {
+                "t": 0.55,
+                "color": [
+                  1.0,
+                  0.9,
+                  0.55,
+                  0.78
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  1.0,
+                  0.78,
+                  0.35,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Additive",
+            "render_mode": "Billboard",
+            "texture": "SoftGlow",
+            "emissive_hdr": 2.4,
+            "soft_particle_fade": 0.35,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.18,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 0
+          }
+        },
+        {
+          "name": "Brilhos Suaves",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Sphere": {
+              "radius": 1.0,
+              "shell_only": false
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "spawn_rate": 60.0,
+          "bursts": [],
+          "max_particles": 400,
+          "lifetime": [
+            0.8,
+            1.6
+          ],
+          "velocity_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "speed": [
+            0.4,
+            1.4
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.8,
+            0.0
+          ],
+          "drag": 0.35,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 0.6,
+          "curl_noise_scale": 1.4,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 0.8,
+          "vortex_pull": 0.15,
+          "collision_enabled": false,
+          "collision_y": 0.0,
+          "collision_bounce": 0.45,
+          "size_range": [
+            0.08,
+            0.18
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -60.0,
+            60.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.2,
+                "in_tangent": 3.2,
+                "out_tangent": 3.2
+              },
+              {
+                "t": 0.25,
+                "value": 1.0,
+                "in_tangent": -0.2,
+                "out_tangent": -0.2
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -1.3333334,
+                "out_tangent": -1.3333334
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  0.55,
+                  1.0,
+                  0.72,
+                  1.0
+                ]
+              },
+              {
+                "t": 0.55,
+                "color": [
+                  0.55,
+                  1.0,
+                  0.72,
+                  1.0
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  0.22,
+                  0.95,
+                  0.55,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Additive",
+            "render_mode": "Billboard",
+            "texture": "SoftGlow",
+            "emissive_hdr": 2.6,
+            "soft_particle_fade": 0.35,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.18,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 0
+          }
+        },
+        {
+          "name": "Vagalumes",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Box": {
+              "extents": [
+                2.4,
+                0.85,
+                2.4
+              ]
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            0.0,
+            0.65,
+            0.2
+          ],
+          "spawn_rate": 36.0,
+          "bursts": [],
+          "max_particles": 200,
+          "lifetime": [
+            2.2,
+            4.2
+          ],
+          "velocity_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "speed": [
+            0.4,
+            1.4
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "drag": 0.35,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 0.85,
+          "curl_noise_scale": 1.4,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 0.8,
+          "vortex_pull": 0.15,
+          "collision_enabled": false,
+          "collision_y": 0.0,
+          "collision_bounce": 0.45,
+          "size_range": [
+            0.12,
+            0.22
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -60.0,
+            60.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.2,
+                "in_tangent": 3.2,
+                "out_tangent": 3.2
+              },
+              {
+                "t": 0.25,
+                "value": 1.0,
+                "in_tangent": -0.2,
+                "out_tangent": -0.2
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -1.3333334,
+                "out_tangent": -1.3333334
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  0.82,
+                  1.0,
+                  0.32,
+                  1.0
+                ]
+              },
+              {
+                "t": 0.55,
+                "color": [
+                  0.82,
+                  1.0,
+                  0.32,
+                  1.0
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  0.45,
+                  0.95,
+                  0.18,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Additive",
+            "render_mode": "Billboard",
+            "texture": "AnimeSpark",
+            "emissive_hdr": 3.4,
+            "soft_particle_fade": 0.35,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.18,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 0
+          }
+        }
+      ],
+      "trails": [],
+      "timeline": {
+        "duration": 4.0,
+        "looping": true,
+        "sync_with_scene_anim": true,
+        "start_delay": 0.0,
+        "events": [],
+        "intensity_keys": [
+          {
+            "time": 0.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          },
+          {
+            "time": 4.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          }
+        ]
+      },
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "kind": "SpawnRate",
+            "pos": [
+              40.0,
+              120.0
+            ],
+            "float_param": 80.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 2,
+            "kind": "SetPosition",
+            "pos": [
+              240.0,
+              100.0
+            ],
+            "float_param": 0.65,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 3,
+            "kind": "SetVelocity",
+            "pos": [
+              430.0,
+              100.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 4,
+            "kind": "SetLifetime",
+            "pos": [
+              620.0,
+              100.0
+            ],
+            "float_param": 1.8,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 5,
+            "kind": "CurlNoise",
+            "pos": [
+              430.0,
+              240.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 6,
+            "kind": "Vortex",
+            "pos": [
+              810.0,
+              100.0
+            ],
+            "float_param": 0.8,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 7,
+            "kind": "Gravity",
+            "pos": [
+              1000.0,
+              100.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 8,
+            "kind": "Gradient",
+            "pos": [
+              810.0,
+              240.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              0.25,
+              0.72,
+              1.0,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 9,
+            "kind": "FloatCurve",
+            "pos": [
+              1000.0,
+              240.0
+            ],
+            "float_param": 0.28,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 10,
+            "kind": "ParticleOutput",
+            "pos": [
+              1210.0,
+              130.0
+            ],
+            "float_param": 2.2,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          }
+        ],
+        "links": [
+          {
+            "id": 11,
+            "from_node": 1,
+            "from_port": 0,
+            "to_node": 2,
+            "to_port": 0
+          },
+          {
+            "id": 12,
+            "from_node": 2,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 0
+          },
+          {
+            "id": 13,
+            "from_node": 3,
+            "from_port": 0,
+            "to_node": 4,
+            "to_port": 0
+          },
+          {
+            "id": 14,
+            "from_node": 4,
+            "from_port": 0,
+            "to_node": 6,
+            "to_port": 0
+          },
+          {
+            "id": 15,
+            "from_node": 6,
+            "from_port": 0,
+            "to_node": 7,
+            "to_port": 0
+          },
+          {
+            "id": 16,
+            "from_node": 7,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 0
+          },
+          {
+            "id": 17,
+            "from_node": 5,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 1
+          },
+          {
+            "id": 18,
+            "from_node": 8,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 1
+          },
+          {
+            "id": 19,
+            "from_node": 9,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 2
+          }
+        ],
+        "groups": [
+          {
+            "id": 900,
+            "title": "Spawn",
+            "min": [
+              20.0,
+              65.0
+            ],
+            "size": [
+              190.0,
+              140.0
+            ],
+            "color": [
+              240,
+              142,
+              36,
+              26
+            ]
+          },
+          {
+            "id": 901,
+            "title": "Initialize",
+            "min": [
+              220.0,
+              65.0
+            ],
+            "size": [
+              570.0,
+              250.0
+            ],
+            "color": [
+              56,
+              189,
+              248,
+              22
+            ]
+          },
+          {
+            "id": 902,
+            "title": "Update",
+            "min": [
+              795.0,
+              65.0
+            ],
+            "size": [
+              390.0,
+              250.0
+            ],
+            "color": [
+              34,
+              197,
+              94,
+              22
+            ]
+          },
+          {
+            "id": 903,
+            "title": "Render",
+            "min": [
+              1195.0,
+              65.0
+            ],
+            "size": [
+              210.0,
+              200.0
+            ],
+            "color": [
+              168,
+              85,
+              247,
+              26
+            ]
+          }
+        ],
+        "next_id": 20
+      },
+      "material_override": null,
+      "afterimage_enabled": false,
+      "afterimage_color": [
+        0.35,
+        1.0,
+        0.65,
+        0.5
+      ],
+      "dissolve_target_mesh": 0.0,
+      "use_gpu_compute": true
+    },
+    {
+      "id": 4,
+      "name": "Chuva Configuravel",
+      "preset_id": "rain",
+      "enabled": true,
+      "solo": false,
+      "muted": false,
+      "loop_playback": true,
+      "seed": 1010,
+      "intensity": 1.0,
+      "global_scale": 2.2,
+      "attach_target": "Global",
+      "emitters": [
+        {
+          "name": "Gotas de Chuva",
+          "enabled": true,
+          "solo": false,
+          "muted": false,
+          "shape": {
+            "Box": {
+              "extents": [
+                2.6,
+                0.25,
+                2.6
+              ]
+            }
+          },
+          "attach_target": "Global",
+          "local_offset": [
+            0.0,
+            3.2,
+            0.0
+          ],
+          "spawn_rate": 300.0,
+          "bursts": [],
+          "max_particles": 900,
+          "lifetime": [
+            0.6,
+            1.0
+          ],
+          "velocity_dir": [
+            0.12,
+            -1.0,
+            0.05
+          ],
+          "speed": [
+            6.8,
+            8.8
+          ],
+          "radial_speed": 0.15,
+          "gravity": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "acceleration": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "drag": 0.35,
+          "turbulence_strength": 0.45,
+          "turbulence_freq": 1.6,
+          "curl_noise_strength": 0.05,
+          "curl_noise_scale": 1.4,
+          "vector_field_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vector_field_strength": 0.0,
+          "attractor_pos": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "attractor_strength": 0.0,
+          "vortex_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "vortex_strength": 0.0,
+          "vortex_pull": 0.15,
+          "collision_enabled": true,
+          "collision_y": 0.02,
+          "collision_bounce": 0.18,
+          "size_range": [
+            0.08,
+            0.15
+          ],
+          "rotation_init_deg": [
+            0.0,
+            360.0
+          ],
+          "rotation_speed_deg": [
+            -60.0,
+            60.0
+          ],
+          "size_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.2,
+                "in_tangent": 3.2,
+                "out_tangent": 3.2
+              },
+              {
+                "t": 0.25,
+                "value": 1.0,
+                "in_tangent": -0.2,
+                "out_tangent": -0.2
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -1.3333334,
+                "out_tangent": -1.3333334
+              }
+            ]
+          },
+          "color_over_life": {
+            "stops": [
+              {
+                "t": 0.0,
+                "color": [
+                  0.78,
+                  0.9,
+                  1.0,
+                  0.72
+                ]
+              },
+              {
+                "t": 0.55,
+                "color": [
+                  0.78,
+                  0.9,
+                  1.0,
+                  0.72
+                ]
+              },
+              {
+                "t": 1.0,
+                "color": [
+                  0.55,
+                  0.75,
+                  0.95,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "opacity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 0.0,
+                "in_tangent": 5.5555553,
+                "out_tangent": 5.5555553
+              },
+              {
+                "t": 0.18,
+                "value": 1.0,
+                "in_tangent": 0.82352936,
+                "out_tangent": 0.82352936
+              },
+              {
+                "t": 0.85,
+                "value": 0.7,
+                "in_tangent": -1.2195122,
+                "out_tangent": -1.2195122
+              },
+              {
+                "t": 1.0,
+                "value": 0.0,
+                "in_tangent": -4.6666675,
+                "out_tangent": -4.6666675
+              }
+            ]
+          },
+          "velocity_over_life": {
+            "keys": [
+              {
+                "t": 0.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              },
+              {
+                "t": 1.0,
+                "value": 1.0,
+                "in_tangent": 0.0,
+                "out_tangent": 0.0
+              }
+            ]
+          },
+          "random_seed_offset": 17,
+          "material": {
+            "blend": "Alpha",
+            "render_mode": "StretchedBillboard",
+            "texture": "RainStreak",
+            "emissive_hdr": 2.0,
+            "soft_particle_fade": 0.35,
+            "depth_fade_distance": 0.35,
+            "flipbook_cols": 1,
+            "flipbook_rows": 1,
+            "flipbook_fps": 0.0,
+            "uv_scroll": [
+              0.0,
+              0.0
+            ],
+            "uv_scale": [
+              1.0,
+              1.0
+            ],
+            "fresnel_power": 2.2,
+            "fresnel_color": [
+              0.45,
+              0.82,
+              1.0,
+              1.0
+            ],
+            "rim_strength": 0.45,
+            "dissolve_amount": 0.0,
+            "dissolve_edge_width": 0.08,
+            "dissolve_edge_color": [
+              1.0,
+              0.55,
+              0.15,
+              1.0
+            ],
+            "distortion_strength": 0.0,
+            "heat_distortion": 0.0,
+            "noise_scale": 3.5,
+            "noise_speed": 1.4,
+            "gradient_map_enabled": false,
+            "color_primary": [
+              0.22,
+              0.68,
+              1.0,
+              1.0
+            ],
+            "color_secondary": [
+              0.05,
+              0.12,
+              0.45,
+              1.0
+            ],
+            "stretch_factor": 0.65,
+            "billboard_align_velocity": false,
+            "unlit_cel_steps": 0
+          }
+        }
+      ],
+      "trails": [],
+      "timeline": {
+        "duration": 4.0,
+        "looping": true,
+        "sync_with_scene_anim": true,
+        "start_delay": 0.0,
+        "events": [],
+        "intensity_keys": [
+          {
+            "time": 0.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          },
+          {
+            "time": 4.0,
+            "intensity": 1.0,
+            "rate_multiplier": 1.0
+          }
+        ]
+      },
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "kind": "SpawnRate",
+            "pos": [
+              40.0,
+              120.0
+            ],
+            "float_param": 80.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 2,
+            "kind": "SetPosition",
+            "pos": [
+              240.0,
+              100.0
+            ],
+            "float_param": 0.65,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 3,
+            "kind": "SetVelocity",
+            "pos": [
+              430.0,
+              100.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 4,
+            "kind": "SetLifetime",
+            "pos": [
+              620.0,
+              100.0
+            ],
+            "float_param": 1.8,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 5,
+            "kind": "CurlNoise",
+            "pos": [
+              430.0,
+              240.0
+            ],
+            "float_param": 1.4,
+            "vec_param": [
+              0.6,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 6,
+            "kind": "Vortex",
+            "pos": [
+              810.0,
+              100.0
+            ],
+            "float_param": 0.8,
+            "vec_param": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 7,
+            "kind": "Gravity",
+            "pos": [
+              1000.0,
+              100.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 8,
+            "kind": "Gradient",
+            "pos": [
+              810.0,
+              240.0
+            ],
+            "float_param": 1.0,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              0.25,
+              0.72,
+              1.0,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 9,
+            "kind": "FloatCurve",
+            "pos": [
+              1000.0,
+              240.0
+            ],
+            "float_param": 0.28,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          },
+          {
+            "id": 10,
+            "kind": "ParticleOutput",
+            "pos": [
+              1210.0,
+              130.0
+            ],
+            "float_param": 2.2,
+            "vec_param": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color_param": [
+              1.0,
+              0.7,
+              0.25,
+              1.0
+            ],
+            "collapsed": false
+          }
+        ],
+        "links": [
+          {
+            "id": 11,
+            "from_node": 1,
+            "from_port": 0,
+            "to_node": 2,
+            "to_port": 0
+          },
+          {
+            "id": 12,
+            "from_node": 2,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 0
+          },
+          {
+            "id": 13,
+            "from_node": 3,
+            "from_port": 0,
+            "to_node": 4,
+            "to_port": 0
+          },
+          {
+            "id": 14,
+            "from_node": 4,
+            "from_port": 0,
+            "to_node": 6,
+            "to_port": 0
+          },
+          {
+            "id": 15,
+            "from_node": 6,
+            "from_port": 0,
+            "to_node": 7,
+            "to_port": 0
+          },
+          {
+            "id": 16,
+            "from_node": 7,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 0
+          },
+          {
+            "id": 17,
+            "from_node": 5,
+            "from_port": 0,
+            "to_node": 3,
+            "to_port": 1
+          },
+          {
+            "id": 18,
+            "from_node": 8,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 1
+          },
+          {
+            "id": 19,
+            "from_node": 9,
+            "from_port": 0,
+            "to_node": 10,
+            "to_port": 2
+          }
+        ],
+        "groups": [
+          {
+            "id": 900,
+            "title": "Spawn",
+            "min": [
+              20.0,
+              65.0
+            ],
+            "size": [
+              190.0,
+              140.0
+            ],
+            "color": [
+              240,
+              142,
+              36,
+              26
+            ]
+          },
+          {
+            "id": 901,
+            "title": "Initialize",
+            "min": [
+              220.0,
+              65.0
+            ],
+            "size": [
+              570.0,
+              250.0
+            ],
+            "color": [
+              56,
+              189,
+              248,
+              22
+            ]
+          },
+          {
+            "id": 902,
+            "title": "Update",
+            "min": [
+              795.0,
+              65.0
+            ],
+            "size": [
+              390.0,
+              250.0
+            ],
+            "color": [
+              34,
+              197,
+              94,
+              22
+            ]
+          },
+          {
+            "id": 903,
+            "title": "Render",
+            "min": [
+              1195.0,
+              65.0
+            ],
+            "size": [
+              210.0,
+              200.0
+            ],
+            "color": [
+              168,
+              85,
+              247,
+              26
+            ]
+          }
+        ],
+        "next_id": 20
+      },
+      "material_override": null,
+      "afterimage_enabled": false,
+      "afterimage_color": [
+        0.7,
+        0.85,
+        1.0,
+        0.4
+      ],
+      "dissolve_target_mesh": 0.0,
+      "use_gpu_compute": true
+    }
+  ]
+}

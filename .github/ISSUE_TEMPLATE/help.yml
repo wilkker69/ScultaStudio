@@ -1,0 +1,11 @@
+name: Pedir ajuda
+description: Dúvida de instalação, uso ou integração
+title: "[Ajuda] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: O que você quer fazer e onde parou?
+      description: Inclua o que já tentou. Remova tokens e caminhos privados.
+    validations:
+      required: true

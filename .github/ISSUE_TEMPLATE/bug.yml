@@ -1,0 +1,27 @@
+name: Relatar um bug
+description: Falha, problema visual ou queda de desempenho no Studio
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Remova dados pessoais, tokens e caminhos privados. Para segurança, consulte SECURITY.md."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir?
+      description: Descreva o arquivo de exemplo, a aba, o comando ou atalho e a sequência de ações.
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: O que aconteceu e o que você esperava?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Versão do Windows, GPU, perfil gráfico e commit. Inclua o backend e a resolução se o problema for visual.
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+[package]
+name = "sculta-bridge"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+crossbeam-channel.workspace = true
+glam.workspace = true
+sculta-core = { path = "../sculta-core" }
+serde.workspace = true
+serde_json.workspace = true

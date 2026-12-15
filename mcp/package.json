@@ -1,0 +1,10 @@
+{
+  "name": "sculta-studio-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": {"node": ">=20"},
+  "scripts": {"start": "node bin/forma-mcp.mjs", "test": "node --test test.mjs"},
+  "dependencies": {"forma-3d": "0.4.6"}
+}
