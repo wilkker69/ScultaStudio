@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Sculta Studio" Language="1033" Version="$(var.Version)" Manufacturer="wilkker69" UpgradeCode="9BE91B13-7222-43B2-BD2A-66CE966AD7EF">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Sculta Studio is installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/wilkker69/ScultaStudio" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/wilkker69/ScultaStudio/issues" />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+          <Directory Id="INSTALLDIR" Name="Sculta Studio">
+            <Component Id="Studio" Guid="EEACD0A1-CEA0-422C-9DF3-32A6D584252E" Win64="yes">
+              <RegistryValue Root="HKCU" Key="Software\ScultaStudio\Installer" Name="Version" Type="string" Value="[ProductVersion]" KeyPath="yes"/>
+              <File Id="Editor" Source="target\release\sculta-studio.exe"/>
+              <File Source="LICENSE" Name="LICENSE.txt"/>
+              <File Source="target\packaging\Notices.txt"/>
+              <File Source="target\packaging\Start.txt"/>
+              <RemoveFolder Id="CleanRoot" On="uninstall" />
+            </Component>
+            <Directory Id="Demos" Name="demos">
+              <Directory Id="Iris" Name="LuaDeIris">
+                <Component Id="Sample" Guid="ABFFFB10-41D2-40CE-A105-93A3C66A6567" Win64="yes">
+                  <RegistryValue Root="HKCU" Key="Software\ScultaStudio\Installer" Name="Demo" Type="integer" Value="1" KeyPath="yes"/>
+                  <File Id="Model" Source="demos\LuaDeIris\LuaDeIris.glb"/>
+                  <File Id="Effects" Source="demos\LuaDeIris\LuaDeIris.scultafx"/>
+                  <RemoveFolder Id="CleanIris" On="uninstall" />
+                  <RemoveFolder Id="CleanDemos" Directory="Demos" On="uninstall" />
+                </Component>
+              </Directory>
+            </Directory>
+          </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="Menu" Name="Sculta Studio">
+          <Component Id="Shortcuts" Guid="58965777-D4A8-4780-9A8C-6410154E54E1" Win64="yes">
+            <RegistryValue Root="HKCU" Key="Software\ScultaStudio\Installer" Name="Menu" Type="integer" Value="1" KeyPath="yes"/>
+            <Shortcut Id="StartStudio" Name="Sculta Studio" Target="[INSTALLDIR]sculta-studio.exe" WorkingDirectory="INSTALLDIR" />
+            <Shortcut Id="StartDemo" Name="Sculta Studio - Lua de Iris" Target="[INSTALLDIR]sculta-studio.exe" WorkingDirectory="INSTALLDIR" Arguments="--open &quot;[Iris]LuaDeIris.glb&quot; --vfx &quot;[Iris]LuaDeIris.scultafx&quot; --workspace VFX --play --no-grid"/>
+            <RemoveFolder Id="CleanMenu" On="uninstall" />
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="Complete" Title="Sculta Studio" Level="1">
+      <ComponentRef Id="Studio"/><ComponentRef Id="Sample"/><ComponentRef Id="Shortcuts"/>
+    </Feature>
+    <UIRef Id="WixUI_Minimal"/>
+    <WixVariable Id="WixUILicenseRtf" Value="target\packaging\License.rtf"/>
+  </Product>
+</Wix>

@@ -3,6 +3,7 @@
 <p align="center">Editor 3D nativo para Windows. Inspecione uma malha, exporte guias UV, anime uma cena e veja os efeitos em tempo real.</p>
 
 <p align="center">
+  <a href="https://github.com/wilkker69/ScultaStudio/releases/download/v0.1.0/ScultaStudio-0.1.0-win64.msi"><b>Baixar para Windows x64</b></a> ·
   <a href="#primeiros-passos"><b>Primeiros passos</b></a> ·
   <a href="docs/TOUR.md">Tour da interface</a> ·
   <a href="#resultados">Resultados</a> ·
@@ -24,7 +25,15 @@
 
 ## Primeiros passos
 
-Use Windows x64, Git, Rust estável com Cargo, as ferramentas de compilação C++ do Visual Studio com o Windows SDK e um driver com suporte a DirectX 12 ou Vulkan. O desenvolvimento foi testado com a Intel UHD 730. Esta versão é distribuída em código-fonte.
+### Instalar no Windows
+
+[Baixar o instalador MSI de 64 bits](https://github.com/wilkker69/ScultaStudio/releases/download/v0.1.0/ScultaStudio-0.1.0-win64.msi) · [Versão e checksum](https://github.com/wilkker69/ScultaStudio/releases/tag/v0.1.0)
+
+Abra o MSI e procure **Sculta Studio** no menu Iniciar. Para ver os efeitos em movimento, abra **Sculta Studio - Lua de Iris**. A instalação é por usuário. O instalador ainda não tem assinatura digital e o Windows pode exibir um aviso. O servidor MCP, o runtime Forma e o FFmpeg são opcionais e vêm separadamente.
+
+### Compilar a partir do código
+
+Use Windows x64, Git, Rust estável com Cargo, as ferramentas de compilação C++ do Visual Studio com o Windows SDK e um driver com suporte a DirectX 12 ou Vulkan. O desenvolvimento foi testado com a Intel UHD 730.
 
 No PowerShell, execute
 

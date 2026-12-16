@@ -3,6 +3,7 @@
 <p align="center">A native 3D editor for Windows. Inspect a mesh, export UV guides, animate a scene and preview particle effects in real time.</p>
 
 <p align="center">
+  <a href="https://github.com/wilkker69/ScultaStudio/releases/download/v0.1.0/ScultaStudio-0.1.0-win64.msi"><b>Download for Windows x64</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
   <a href="docs/TOUR.md">Interface tour</a> ·
   <a href="#results">Results</a> ·
@@ -28,6 +29,14 @@
 ![Windows x64](https://img.shields.io/badge/Windows-x64-344560)
 ![Rust and wgpu](https://img.shields.io/badge/Rust-wgpu-e98033)
 [![Source available](https://img.shields.io/badge/license-source%20available-795441)](LICENSE)
+
+### Install on Windows
+
+[Download the 64-bit MSI](https://github.com/wilkker69/ScultaStudio/releases/download/v0.1.0/ScultaStudio-0.1.0-win64.msi) · [Release notes and checksum](https://github.com/wilkker69/ScultaStudio/releases/tag/v0.1.0)
+
+Run the installer, then open **Sculta Studio** from the Start menu. Choose **Sculta Studio - Lua de Iris** for the animated demo. The installer runs per user and is currently unsigned, so Windows may show a warning. The optional MCP server, Forma runtime and FFmpeg are separate.
+
+### Build from source
 
 Build from source with Git, stable Rust, the Visual Studio C++ Build Tools and the Windows SDK. Use a graphics driver that supports DirectX 12 or Vulkan. Run these commands in PowerShell.
 
